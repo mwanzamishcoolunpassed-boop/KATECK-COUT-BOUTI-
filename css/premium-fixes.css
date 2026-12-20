@@ -1,0 +1,99 @@
+/* KATECK premium UI/UX refinement — mobile-first corrections */
+:root{--gold:#e7c36f;--gold2:#b98a39;--ink:#070707;--muted:#bdb6a8;--line:rgba(231,195,111,.2)}
+body{background:#050505;color:#f5f1e8}
+.app-shell:before{opacity:.25;background-size:cover}
+.app-shell:after{background:linear-gradient(180deg,rgba(0,0,0,.56),rgba(0,0,0,.88) 55%,#050505 100%)}
+.page-wrap{width:min(1380px,calc(100% - 56px))}
+.site-header{height:86px;border-color:rgba(231,195,111,.3);background:linear-gradient(110deg,rgba(22,19,14,.9),rgba(5,5,5,.82));box-shadow:0 14px 42px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.1)}
+.brand-image{display:flex;align-items:center;justify-content:flex-start;min-width:0}
+.brand-logo{display:block;width:174px;height:auto;max-height:64px;object-fit:contain;object-position:left center;filter:drop-shadow(0 2px 10px rgba(223,174,76,.12))}
+.header-actions{gap:16px}.header-actions button{min-width:38px;min-height:38px;border-radius:50%;font-size:21px}.header-actions button:hover{background:rgba(231,195,111,.1)}
+.desktop-nav button{font-size:13px;letter-spacing:.025em;padding:12px 14px}
+.campaign-hero{min-height:600px;margin:30px 0 28px;border-color:rgba(231,195,111,.28);background:radial-gradient(ellipse at 75% 40%,rgba(183,137,53,.1),transparent 45%),#070707}
+.campaign-image{left:32%;right:0}.campaign-image img{object-position:75% 28%;opacity:1}.campaign-image-shade{background:linear-gradient(90deg,#070707 0%,rgba(7,7,7,.92) 11%,rgba(7,7,7,.56) 42%,rgba(7,7,7,.03) 78%),linear-gradient(0deg,rgba(0,0,0,.56),transparent 42%)}
+.campaign-copy{max-width:660px;padding:68px 0 68px 6.2%}.campaign-copy .eyebrow{font-size:10px;letter-spacing:.22em}.campaign-copy h1{font-size:clamp(46px,5.3vw,78px);line-height:1.02;margin:22px 0 18px}.campaign-copy p{max-width:450px;font-size:15px;line-height:1.85;color:#d7d0c3}.campaign-copy .gold-button{min-height:49px;padding:14px 25px}.campaign-meta{margin-top:36px;display:flex;align-items:center;gap:13px;color:#c4b99f;font-size:8px;letter-spacing:.2em}.campaign-meta i{width:3px;height:3px;border-radius:50%;background:var(--gold)}
+.signature-strip{margin:8px 0 44px;border:1px solid rgba(231,195,111,.18);border-radius:16px;background:linear-gradient(110deg,rgba(255,255,255,.045),rgba(0,0,0,.25));padding:20px 12px}.signature-number{color:var(--gold);font-family:'Playfair Display',serif;font-size:25px}.signature-strip b{font-family:'Playfair Display',serif;font-size:16px}.signature-strip small{color:#aaa}
+.category-feature{padding:10px 0 24px}.category-feature .section-heading h2,.featured-section .section-heading h2{font-size:clamp(32px,3.6vw,46px)}
+.category-chip{min-width:116px;min-height:86px;border-radius:15px;border-color:rgba(231,195,111,.17);background:rgba(10,10,10,.78)}.category-chip span:last-child{font-size:11px;letter-spacing:.02em}
+.product-grid{gap:18px}.product-card{display:flex;flex-direction:column;border:1px solid rgba(231,195,111,.19);background:linear-gradient(145deg,rgba(28,25,20,.9),rgba(5,5,5,.96));box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.product-image{display:block;flex:0 0 auto;height:auto;aspect-ratio:1/1;width:100%;padding:18px;border:0;border-radius:0;background:radial-gradient(ellipse at 50% 45%,rgba(213,177,100,.14),rgba(10,10,10,.08) 65%);overflow:hidden}
+.product-image img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;transform:scale(.88);filter:drop-shadow(0 16px 18px rgba(0,0,0,.5))}
+.product-info{position:relative;z-index:1;display:flex;flex-direction:column;gap:8px;min-height:120px;padding:14px 16px 15px;background:linear-gradient(180deg,rgba(17,16,14,.98),rgba(5,5,5,.99));border-top:1px solid rgba(255,255,255,.07)}
+.product-name{display:block;width:100%;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.35;min-height:34px;font-size:13px;color:#f5f0e5}
+.product-bottom{margin-top:0;gap:10px}.product-bottom strong{font-size:18px;letter-spacing:.01em}.add-btn{width:38px;height:38px;border-radius:50%;font-size:19px;background:rgba(231,195,111,.08)}.product-info>small{font-size:10px;color:#aaa}
+.product-badge{border-radius:3px;background:linear-gradient(110deg,#f0d58f,#bd8b37);padding:6px 9px;font-size:8px;letter-spacing:.13em}.wish-btn{width:34px;height:34px;right:12px;top:12px;background:rgba(0,0,0,.68);backdrop-filter:blur(8px)}
+.shop-toolbar{margin:24px 0 18px;padding:12px 0;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);font-size:13px;color:#d6cdbb}.shop-toolbar button{border-color:rgba(231,195,111,.35);padding:10px 15px;color:#ead7a9}
+.inner-page{padding-top:64px}.page-title{margin-bottom:34px}.page-title .eyebrow{font-size:10px;letter-spacing:.22em}.page-title h1{font-size:clamp(42px,5vw,64px);margin:13px 0}.page-title p{font-size:14px;line-height:1.7;color:#c6c0b5}
+.collection-card{border-color:rgba(231,195,111,.22);background:linear-gradient(110deg,rgba(90,67,30,.48),rgba(7,7,7,.96));min-height:205px}.collection-card.silver,.collection-card.purple,.collection-card.dark{background:linear-gradient(110deg,rgba(80,72,54,.38),rgba(7,7,7,.96))}.collection-card img{object-fit:contain;max-width:36%;max-height:155px}
+.contact-banner{border-color:rgba(231,195,111,.34);background:radial-gradient(ellipse at 90% 0%,rgba(193,146,57,.16),transparent 42%),linear-gradient(110deg,#17130d,#070707)}
+.site-footer{margin-top:25px;border-top-color:rgba(231,195,111,.2)}.site-footer .brand-logo{width:158px;max-height:66px}.site-footer>div:first-child>p{font-size:12px;color:#d6b96f}.footer-bottom{border-top-color:rgba(231,195,111,.12);color:#8d877b}.story-card>.brand{justify-content:center}.story-card .brand-logo{width:min(270px,80%)}
+.bottom-nav{background:rgba(7,7,7,.94);border:1px solid rgba(231,195,111,.32);box-shadow:0 12px 35px rgba(0,0,0,.5),inset 0 1px rgba(255,255,255,.07);backdrop-filter:blur(20px)}
+.bottom-nav button{font-size:10px;letter-spacing:.02em}.bottom-nav button.active{color:#f0cc77}
+@media(max-width:1050px){.page-wrap{width:calc(100% - 40px)}.campaign-hero{min-height:550px}.campaign-image{left:25%}.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){
+ .page-wrap{width:calc(100% - 28px);padding-bottom:105px}
+ .site-header{height:68px;margin-top:9px;padding:7px 10px;border-radius:15px;gap:8px}.brand-logo{width:138px;max-height:52px}.header-actions{gap:4px}.header-actions button{min-width:33px;min-height:34px;padding:5px;font-size:18px}.header-actions i{right:-1px;top:-2px;min-width:14px;height:14px;font-size:9px}.menu-toggle{min-width:39px!important;min-height:39px!important;border-radius:11px!important}
+ .campaign-hero{display:flex;flex-direction:column;min-height:0;margin:13px 0 22px;border-radius:17px}.campaign-image{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:16/9;order:1}.campaign-image img{object-position:75% 25%;object-fit:cover}.campaign-image-shade{background:linear-gradient(0deg,rgba(0,0,0,.7),transparent 50%)}.campaign-copy{order:2;width:100%;max-width:none;padding:22px 18px 23px}.campaign-copy .eyebrow{font-size:8px;letter-spacing:.15em;line-height:1.6}.campaign-copy h1{font-size:clamp(34px,9vw,47px);line-height:1.04;margin:12px 0}.campaign-copy p{font-size:12px;line-height:1.75}.campaign-copy .hero-buttons{display:flex;align-items:center;gap:11px;margin-top:17px}.campaign-copy .gold-button{font-size:11px;padding:12px 15px;min-height:43px}.campaign-copy .text-button{font-size:10px}.campaign-meta{gap:7px;margin-top:21px;font-size:6px;letter-spacing:.12em;flex-wrap:wrap}
+ .signature-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 8px;margin:0 0 30px;padding:15px 9px}.signature-strip>div{padding:3px 8px;gap:8px}.signature-number{font-size:19px}.signature-strip b{font-size:12px}.signature-strip small{font-size:9px}
+ .category-feature .section-heading{text-align:left;margin-bottom:8px}.category-feature .section-heading h2,.featured-section .section-heading h2{font-size:31px}.category-feature .section-heading p,.featured-section .section-heading p{font-size:11px}.category-shell{margin:8px 0 23px}.category-scroller{gap:8px;padding:7px 1px 13px}.category-chip{min-width:94px;min-height:74px;padding:9px 10px}.category-chip span:last-child{font-size:9px}.scroll-hint{font-size:7px;right:2px}
+ .section-block{padding:8px 0 31px}.section-heading{margin-bottom:16px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product-card{border-radius:13px}.product-image{aspect-ratio:1/1;padding:10px}.product-image img{transform:scale(.9)}.product-info{min-height:112px;padding:10px 10px 11px;gap:7px}.product-name{font-size:11px;min-height:30px;line-height:1.35}.product-bottom strong{font-size:15px}.add-btn{width:32px;height:32px;font-size:17px}.product-info>small{font-size:9px}.product-badge{font-size:7px;left:8px;top:8px;padding:5px 7px}.wish-btn{width:29px;height:29px;right:8px;top:8px}
+ .inner-page{padding:40px 0 55px}.page-title{margin-bottom:23px}.page-title h1{font-size:39px}.page-title p{font-size:12px}.shop-toolbar{margin:18px 0 14px;padding:11px 0;font-size:11px}.shop-toolbar button{font-size:10px;padding:8px 10px}.collection-grid{grid-template-columns:1fr;gap:11px}.collection-card{min-height:155px;padding:17px}.collection-card h3{font-size:21px}.collection-card p{font-size:10px}.collection-card img{height:118px;max-width:34%}.contact-banner{padding:22px 18px;margin-bottom:28px}.contact-banner h2{font-size:29px}.contact-banner p{font-size:11px}.contact-banner .gold-button{font-size:11px}
+ .bottom-nav{bottom:7px;left:9px;right:9px;padding:7px 3px;border-radius:16px;min-height:64px}.bottom-nav button{gap:4px;padding:4px 0;font-size:9px}.site-footer{padding:24px 0 15px}.site-footer .brand-logo{width:145px}.footer-bottom{font-size:8px;line-height:1.6}.story-card{padding:24px 17px}.story-card p{font-size:15px;line-height:1.7}
+}
+@media(max-width:380px){.brand-logo{width:124px}.header-actions{gap:2px}.campaign-copy h1{font-size:33px}.campaign-copy .hero-buttons{gap:7px}.campaign-copy .gold-button{padding:11px 12px;font-size:10px}.product-grid{gap:8px}.product-info{padding:9px}.product-name{font-size:10px}.product-bottom strong{font-size:14px}}
+@media(min-width:721px) and (max-width:900px){.site-header{gap:10px;padding-inline:14px}.brand-logo{width:150px}.desktop-nav button{padding:10px 7px;font-size:10px}.header-actions{gap:5px}.campaign-copy{max-width:520px}.campaign-copy h1{font-size:52px}}
+
+
+/* KATECK storefront — mobile-first navigation and frontend-only checkout */
+.desktop-nav{gap:clamp(.25rem,.7vw,.75rem)}
+.desktop-nav button{padding:1em 1.2em;font-size:clamp(.78rem,.9vw,.92rem)}
+.header-actions{gap:clamp(.35rem,1vw,.8rem)}
+.header-actions .bag-action{font-size:clamp(1.35rem,2vw,1.8rem)}
+.menu-toggle{display:grid!important;place-items:center!important;width:2.65em;height:2.65em;border:1px solid rgba(231,195,111,.48)!important;border-radius:50%!important;font-size:2rem!important;line-height:.7;padding:0!important;color:var(--gold)!important}
+.payment-panel{margin-top:1.1rem;padding:1.1rem;border:1px solid rgba(231,195,111,.25);border-radius:1rem;background:linear-gradient(135deg,rgba(231,195,111,.09),rgba(0,0,0,.35))}
+.payment-panel h3{font-family:'Playfair Display',serif;font-size:1.35rem;margin:.5rem 0}
+.payment-panel p{font-size:.85rem;line-height:1.65;color:#c9c2b4}
+.payment-logos{display:flex;gap:.65rem;flex-wrap:wrap;margin:.9rem 0 1rem}
+.payment-logos span{flex:1 1 40%;padding:.8rem;border:1px solid rgba(231,195,111,.2);border-radius:.7rem;text-align:center;font-size:.85rem;letter-spacing:.04em}
+.payment-logos b{display:block;color:var(--gold);font-size:1rem}
+.sms-link{display:block;text-align:center;margin-top:.85rem;color:var(--gold);font-size:.85rem}
+.menu-links button{display:flex;justify-content:space-between;align-items:center}
+.menu-links button:after{content:'↗';color:var(--gold);font-size:.85em}
+.bottom-nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+.bottom-nav button{min-width:0;min-height:3.9rem;justify-content:center;gap:.22rem;padding:.3rem .1rem;font-size:clamp(.62rem,2.2vw,.78rem);font-weight:600;letter-spacing:.015em}
+.bottom-nav .nav-icon{display:grid;place-items:center;width:100%;font-family:'DM Sans',sans-serif;font-size:clamp(1.65rem,6.2vw,2.25rem);line-height:1;color:var(--gold)}
+.bottom-nav button.active .nav-icon{transform:translateY(-.08rem);text-shadow:0 0 .8rem rgba(231,195,111,.45)}
+@media(max-width:720px){
+ .page-wrap{width:94%;padding-bottom:6.8rem}
+ .site-header{width:100%;height:auto;min-height:4.2rem;margin-top:2.5%;padding:2.2% 3%;border-radius:1rem}
+ .brand-logo{width:clamp(7.4rem,35vw,9.5rem);max-height:3rem}
+ .header-actions button{min-width:2.55rem;min-height:2.55rem}
+ .menu-toggle{width:2.65rem;height:2.65rem;font-size:2.1rem!important}
+ .campaign-hero{margin-top:3%;border-radius:1.1rem}
+ .campaign-image{aspect-ratio:1.18/1;max-height:68vw}
+ .campaign-copy{padding:5.5% 5% 6%}
+ .campaign-copy h1{font-size:clamp(2.05rem,9vw,3.05rem)}
+ .campaign-copy p{font-size:clamp(.78rem,3.2vw,.94rem)}
+ .campaign-copy .hero-buttons{flex-wrap:wrap;gap:.8rem}
+ .campaign-copy .gold-button{font-size:clamp(.72rem,2.8vw,.88rem);padding:.9em 1.15em}
+ .signature-strip{padding:4%;gap:1rem .4rem;border-radius:1rem}
+ .signature-strip b{font-size:clamp(.75rem,3.2vw,.95rem)}
+ .category-chip{min-width:27%;min-height:5rem;padding:4% 3%;}
+ .category-chip span:first-child{font-size:clamp(1.5rem,6vw,2rem)!important}
+ .category-chip span:last-child{font-size:clamp(.65rem,2.6vw,.78rem)}
+ .product-grid{gap:3%;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .product-image{padding:6%;}
+ .product-info{padding:6%;min-height:0}
+ .product-name{font-size:clamp(.68rem,2.8vw,.84rem)}
+ .product-bottom strong{font-size:clamp(.85rem,3.7vw,1.05rem)}
+ .add-btn{width:2.35rem;height:2.35rem;font-size:1.25rem}
+ .bottom-nav{left:3%;right:3%;bottom:1.5%;width:94%;min-height:4.6rem;padding:1.2% 1%;border-radius:1.1rem}
+ .bottom-nav button{min-height:3.8rem}
+ .bottom-nav .nav-icon{font-size:clamp(1.7rem,7vw,2.35rem)}
+ .menu-panel{width:min(88%,25rem);padding:5% 6% 7%}
+ .menu-links button{font-size:clamp(1.05rem,4.8vw,1.35rem);padding:4% 0}
+ .cart-drawer{width:min(94%,30rem);padding:5%}
+ .payment-panel{padding:5%}
+ .payment-panel p{font-size:clamp(.75rem,3vw,.88rem)}
+}
+@media(min-width:721px){.bottom-nav{display:none!important}.page-wrap{width:92%}.campaign-hero{min-height:clamp(34rem,48vw,42rem)}.campaign-copy{padding-left:6%}}

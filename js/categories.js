@@ -1,5 +1,4 @@
-// MIZCYR://CREATIVE-DIRECTION — Category labels and icons are editable here.
-export const categories = [
+window.KATECK_CATEGORIES = [
   { name: 'All Styles', icon: 'Sparkles' },
   { name: 'Italian Dress Code', icon: 'BriefcaseBusiness' },
   { name: 'Simple With Impact', icon: 'Gem' },
@@ -22,4 +21,4 @@ export const categories = [
   { name: 'Office vs Mafia', icon: 'Crown' },
   { name: 'Couple Looks', icon: 'Heart' },
   { name: 'Trending Now', icon: 'TrendingUp' }
-]
+];
