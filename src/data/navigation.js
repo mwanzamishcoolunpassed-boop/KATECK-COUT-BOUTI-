@@ -1,0 +1,2 @@
+export const navigation = ['Home', 'Shop', 'Collections', 'New Arrivals', 'About KATECK', 'Contact']
+export const story = 'Fashion is more than clothing. It is a language of identity, confidence and expression. From timeless classics to contemporary streetwear, every style tells a story. KATECK COUT BOUTI brings together diverse fashion expressions for individuals who appreciate quality, individuality and timeless style.'

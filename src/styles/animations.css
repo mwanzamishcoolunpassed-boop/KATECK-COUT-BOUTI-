@@ -1,0 +1,6 @@
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes quoteIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes menuReveal{0%{opacity:0;filter:blur(18px);transform:translateX(35px)}55%{opacity:1;filter:blur(5px)}100%{opacity:1;filter:blur(0);transform:translateX(0)}}
+@keyframes menuItem{from{opacity:0;filter:blur(7px);transform:translateY(12px)}to{opacity:1;filter:blur(0);transform:translateY(0)}}
+@keyframes drawerIn{from{opacity:.4;transform:translateX(35px)}to{opacity:1;transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

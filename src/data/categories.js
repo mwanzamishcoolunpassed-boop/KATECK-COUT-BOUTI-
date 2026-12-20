@@ -1,0 +1,25 @@
+// MIZCYR://CREATIVE-DIRECTION — Category labels and icons are editable here.
+export const categories = [
+  { name: 'All Styles', icon: 'Sparkles' },
+  { name: 'Italian Dress Code', icon: 'BriefcaseBusiness' },
+  { name: 'Simple With Impact', icon: 'Gem' },
+  { name: 'Drip Culture', icon: 'Flame' },
+  { name: 'Random Fits', icon: 'Shuffle' },
+  { name: 'Dresses', icon: 'Shirt' },
+  { name: 'Cargo Pants', icon: 'Layers' },
+  { name: 'Sneakers', icon: 'Footprints' },
+  { name: 'Hoodies', icon: 'Shirt' },
+  { name: 'Headwear', icon: 'HardHat' },
+  { name: 'Socks', icon: 'Footprints' },
+  { name: 'Backpacks', icon: 'Backpack' },
+  { name: 'Handbags', icon: 'ShoppingBag' },
+  { name: 'Bracelets', icon: 'CircleDot' },
+  { name: 'Chains', icon: 'Link' },
+  { name: 'Necklaces', icon: 'Gem' },
+  { name: 'Sunglasses', icon: 'Glasses' },
+  { name: 'Belts', icon: 'Minus' },
+  { name: 'Watches', icon: 'Watch' },
+  { name: 'Office vs Mafia', icon: 'Crown' },
+  { name: 'Couple Looks', icon: 'Heart' },
+  { name: 'Trending Now', icon: 'TrendingUp' }
+]

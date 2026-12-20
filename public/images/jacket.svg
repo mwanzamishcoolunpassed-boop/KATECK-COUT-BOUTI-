@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 222">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee9dc"/><stop offset=".45" stop-color="#77736a"/><stop offset="1" stop-color="#181818"/></linearGradient><radialGradient id="bg"><stop stop-color="#34312a"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient></defs>
+    <rect width="222" height="222" rx="22" fill="url(#bg)"/><circle cx="111" cy="104" r="87" fill="none" stroke="#b9964a" opacity=".15"/>
+    <path d="M80 52 L112 30 L145 52 L166 95 L145 107 L134 87 L134 188 L91 188 L91 87 L80 107 L59 95Z" fill="url(#g)" stroke="#d8c18b" stroke-width="3"/><path d="M112 31 L112 188 M96 43 L112 61 L128 43" stroke="#f5e8c9" stroke-width="3" fill="none"/><text x="111" y="211" font-family="Arial" font-size="9" fill="#c5a65c" text-anchor="middle" letter-spacing="3">JACKET</text></svg>

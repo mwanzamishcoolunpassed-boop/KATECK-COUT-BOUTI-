@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 222">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee9dc"/><stop offset=".45" stop-color="#77736a"/><stop offset="1" stop-color="#181818"/></linearGradient><radialGradient id="bg"><stop stop-color="#34312a"/><stop offset="1" stop-color="#0b0b0b"/></radialGradient></defs>
+    <rect width="222" height="222" rx="22" fill="url(#bg)"/><circle cx="111" cy="104" r="87" fill="none" stroke="#b9964a" opacity=".15"/>
+    <path d="M34 92 Q75 72 102 93 L96 137 Q89 154 65 146 Q43 139 34 92Z M119 93 Q148 72 188 92 Q179 139 157 146 Q133 154 126 137Z" fill="#111" stroke="#d9bc73" stroke-width="5"/><path d="M101 99 Q111 88 121 99" stroke="#d9bc73" stroke-width="5" fill="none"/><text x="111" y="211" font-family="Arial" font-size="9" fill="#c5a65c" text-anchor="middle" letter-spacing="3">SHADES</text></svg>
